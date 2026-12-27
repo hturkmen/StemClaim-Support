@@ -1,1 +1,17 @@
 *{box-sizing:border-box}body{background:#fbf8f0;color:#153d32;margin:0;font:1.08rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}nav,main,footer{width:min(92%,48rem);margin:auto}header{border-bottom:1px solid #c6d8c9}nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 0}a{color:#006351;text-underline-offset:.2em;overflow-wrap:anywhere}a:hover,summary:hover{color:#a33d29}.brand{font:700 1.48rem Georgia,serif;margin-right:auto;text-decoration:none}.brand span{color:#b4422b}.hero{background:#123e33;color:#fffdf5;padding:clamp(1.5rem,6vw,3.6rem);border-radius:1.5rem;margin:2rem 0}.tag{font-weight:650;color:#f4d09b;letter-spacing:.09em;font-size:.8rem;text-transform:uppercase}h1,h2{font:500 clamp(2.4rem,7vw,4rem)/1.06 Georgia,serif;letter-spacing:-.025em;margin:.5em 0}h2{font-size:clamp(1.75rem,4.3vw,2.25rem);margin-top:1.2em}p{max-width:63ch}.cta{display:inline-block;background:#fce0b7;color:#183b31;padding:.65rem 1rem;font-weight:680;border-radius:.7rem;text-decoration:none}li{padding-left:.4rem;margin:1rem 0}li::marker{font-weight:700;color:#a33d29}ol{padding-left:1.4rem}details{border-top:1px solid #bfd2c6;padding:.9rem 0}summary{cursor:pointer;font-weight:650}.card{background:#e1eddf;border-radius:1.25rem;padding:1.4rem 1.65rem;margin:2rem 0}.card h2{margin:0 0 .5rem}.card .cta{background:#174c3d;color:white}footer{padding:2rem 0;margin-top:2rem;border-top:1px solid #bfd2c6;font-size:.95rem}:focus-visible{outline:3px solid #c45535;outline-offset:4px}@media(max-width:420px){nav{font-size:.91rem;gap:.6rem}.brand{font-size:1.18rem}}
+
+section{scroll-margin-top:1.5rem}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem;margin-top:1.5rem}
+.links a:not(.cta){color:#fffdf5}
+.links a:not(.cta):hover{text-decoration-thickness:3px}
+.prices,.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.prices article{background:#fff;border:1px solid #c6d8c9;border-radius:1rem;padding:1.2rem}
+.prices article+article{background:#e1eddf}
+.prices h3{margin:0 0 .4rem;font-size:1.1rem}
+.prices strong{font:600 2.2rem Georgia,serif;color:#12483d}
+.prices small{font:500 .95rem -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap}
+.prices p{margin-bottom:0;font-size:1rem}
+.examples figure{margin:1rem 0;text-align:center}
+.examples img{width:min(100%,18rem);height:auto;border:1px solid #c6d8c9;border-radius:1.5rem}
+.examples figcaption{margin:.65rem auto 0;max-width:30ch;font-size:.95rem}
+@media(max-width:38rem){.prices,.examples{grid-template-columns:1fr}.links{gap:.85rem}}

@@ -1,0 +1,36 @@
+name: StemClaim support
+description: Get help with a delivery, credit request, report or subscription.
+title: "[StemClaim] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Please use fictional examples. Leave out real photos, invoices, backups, names, contact details, account identifiers and receipts.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What do you need help with?
+      options:
+        - Receiving flowers
+        - Damage and photos
+        - Supplier credits and deadlines
+        - Reports and comparisons
+        - Backup or restore
+        - StemClaim Pro
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Tell us the steps, what you expected and what you saw. Use made-up details.
+      placeholder: I entered four bunches of ten roses on the delivery screen and expected to see 40 stems.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version and iOS version
+      description: Find the app version in StemClaim Settings.
+      placeholder: StemClaim 1.0 on iOS 26
